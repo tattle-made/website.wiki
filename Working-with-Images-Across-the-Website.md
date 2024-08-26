@@ -1,5 +1,3 @@
-# Working with Images Across the Website
-
 This guide covers best practices for handling images throughout the project. For detailed information on Gatsby’s image handling, refer to the [Gatsby Image Documentation](https://www.gatsbyjs.com/docs/how-to/images-and-media/), which provides an overview and links to related articles.
 
 ## Table of Contents
