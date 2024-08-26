@@ -15,6 +15,7 @@ This guide covers best practices for handling images throughout the project. For
    * [Using images inside a Div](#using-images-inside-a-div)
 - [Relative URLs in the normal `img` tag or `Image` grommet component won't work directly](#relative-urls-in-the-normal-img-tag-or-image-grommet-component-wont-work-directly)
 - [Working with GIFs](#working-with-gifs)
+- [Related Pull Request](#related-pull-request)
 
 ## How to add images to the Website
 
@@ -179,4 +180,6 @@ This guide covers best practices for handling images throughout the project. For
 - In MDX files, directly use the markdown syntax `![Alt title](../images/my-gif.gif)`
 - In JS or JSX files, use it with the `img` tag or the `Image` grommet component. It won't work with the [`StaticImage`](#the-staticimage-component-for-static-images) component.
 
+## Related Pull Request
+- The [feat: standardize image usage across the website #196](https://github.com/tattle-made/website/pull/196) Pull Request introduced all the major changes related to the images. The PR includes more technical details about the implementation. 
 
